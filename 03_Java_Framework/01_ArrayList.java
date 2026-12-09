@@ -37,6 +37,22 @@ class ArrayList
         list.clear();
         System.out.println(list.size());
 
+        //Get Element Stored at any index
+        System.out.println(list.get(2));
+
+        //Setting of any element at any index
+        list.set(0,0)  //Older Element gets replaced
+        System.out.println(list);
+
+        //toArray
+        Object[] arr = list. toArray();
+        for (Object obj: arr) {
+        System.out.println(obj);
+        }
+
+        //Contains Element
+        System.out.println(list.contains(10));
+
         //Iteration of a list
         Iterator<Integer> iterator = list.iterator();
         while(iterator.hasNext()){
